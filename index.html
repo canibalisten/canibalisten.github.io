@@ -122,7 +122,7 @@ main section+section{border-top:1px solid var(--line)}
 .avatar img{width:100%;height:100%;object-fit:cover;display:block}
 /* Foto 6: leicht vergrößert und oben ausgerichtet, damit der helle Streifen am unteren Rand verschwindet */
 #team .person:nth-child(6) .avatar img{object-position:center top;transform:scale(1.06);transform-origin:center top}
-.sponsor img{max-width:100%;max-height:72px;object-fit:contain}
+.sponsor img{max-width:100%;max-height:72px;object-fit:contain;background:#fff;padding:12px 16px;border-radius:6px;box-sizing:content-box}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px}
 .gallery figure{margin:0;border:1px solid var(--line);background:var(--panel)}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
@@ -672,7 +672,7 @@ footer a.mail:hover{text-decoration:underline}
   // Team-Bereich (Namen, Rollen, Fotos): steht in der eigenen Datei team.js
 
   var SPONSOREN = [
-    { name: 'Platzhalter', art: 'Hauptsponsor', logo: 'bilder/sponsor1.png' },
+    { name: 'Frequentis', art: 'Sponsor',      logo: 'bilder/sponsor-frequentis.png' },
     { name: 'Platzhalter', art: 'Partner',      logo: 'bilder/sponsor2.png' },
     { name: 'Platzhalter', art: 'Unterstützer', logo: 'bilder/sponsor3.png' }
   ];
