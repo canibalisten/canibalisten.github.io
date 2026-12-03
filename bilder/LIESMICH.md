@@ -6,7 +6,7 @@ Ladet hier eure Fotos hoch (Add file → Upload files). Diese Dateinamen erkennt
 |---|---|
 | `team1.jpg` … `team6.jpg` | Fotos der Teammitglieder (Reihenfolge wie in index.html) |
 | `betreuung.jpg` | Foto der Betreuungsperson |
-| `sponsor1.png` … `sponsor3.png` | Sponsoren-Logos |
+| `sponsor-firmenname.png` (z. B. `sponsor-frequentis.png`) | Sponsoren-Logos – am besten PNG, gern mit durchsichtigem Hintergrund, ohne breiten weißen Rand. Danach in `index.html` bei `SPONSOREN` eine Zeile ergänzen. |
 | `galerie1.jpg` … `galerie6.jpg` | Fotos im Bereich „Aus der Werkstatt“ |
 
 Tipps:
